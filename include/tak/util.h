@@ -4,6 +4,7 @@
 #include <vector>
 #include <cstdint>
 #include <algorithm>
+#include <cassert>
 
 namespace Tak {
 
@@ -26,7 +27,7 @@ struct Pieces {
   uint8_t black_cap;
   uint8_t white_cap;
   uint8_t num_black() const {return black_flat + black_cap;}
-  uint8_t num_white() const {return black_flat + black_cap;}
+  uint8_t num_white() const {return white_flat + white_cap;}
 };
 
 // Global variables
