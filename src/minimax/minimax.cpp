@@ -86,8 +86,8 @@ eval_t Minimax::negamax(int depth, eval_t alpha, eval_t beta) {
   if(t.get_depth() >= depth){
     switch(t.get_flag()){
       case EXACT      : return t.get_eval();
-      case LOWERBOUND : alpha = std::max(alpha, t.get_eval());
-      case UPPERBOUND : beta = std::min(beta, t.get_eval());
+      case LOWERBOUND : alpha = std::max(alpha, t.get_eval()); break;
+      case UPPERBOUND : beta = std::min(beta, t.get_eval()); break;
     }
     if(alpha >= beta) return t.get_eval();
   }

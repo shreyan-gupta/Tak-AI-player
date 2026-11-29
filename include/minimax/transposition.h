@@ -38,7 +38,7 @@ class Transposition {
 
   void set_depth(int d) {data = (data & ~0xf) | d;}
   void set_move(Tak::Move &m) {move = m;}
-  void set_eval(Tak::eval_t e) {data = (data & 0x3f) | (e << 7);}
+  void set_eval(Tak::eval_t e) {data = (data & 0x7f) | (e << 7);}
   void set_flag(int f) {data = (data & ~0x30) | f;}
   void lock() {data |= 0x40;}
   void unlock() {data &= ~0x40;}
